@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historically Awkward Studio</title>
+<meta name="description" content="Historically Awkward Studio creates short animated history videos and sends them to the creator's TikTok inbox as drafts.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="top">
+    <img src="logo.png" alt="Historically Awkward logo">
+    <a class="brand" href="index.html">Historically Awkward Studio</a>
+    <nav>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <img src="logo.png" alt="The Historically Awkward explorer">
+    <div>
+      <h1>Animated history, delivered to your TikTok drafts.</h1>
+      <p class="lead">Historically Awkward Studio is the production tool behind the Historically Awkward channel (@historicallyawkward). It turns researched history stories into short animated map videos and sends the finished videos to the creator's TikTok account as drafts.</p>
+    </div>
+  </section>
+
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="card"><b>1. Produce</b><br>The studio writes the script, records the narration and renders a vertical animated map video for each story.</div>
+    <div class="card"><b>2. Connect</b><br>The creator logs in with TikTok (Login Kit) and chooses to authorize the studio. Access can be removed at any time in TikTok settings.</div>
+    <div class="card"><b>3. Send as draft</b><br>With the creator's consent, the video is uploaded to their TikTok inbox as a draft (Content Posting API). Nothing is published automatically.</div>
+    <div class="card"><b>4. Review and post</b><br>The creator opens the TikTok app, edits the caption, picks the privacy setting and posts it themselves.</div>
+    <div class="card"><b>5. Learn</b><br>The studio reads the public stats of the creator's own videos (views, likes, comments, shares) to choose better topics for the next episodes.</div>
+  </div>
+
+  <h2>What we use from TikTok</h2>
+  <ul>
+    <li><b>Login Kit</b> (<code>user.info.basic</code>): to show which TikTok account is connected (nickname and profile picture).</li>
+    <li><b>Content Posting API</b> (<code>video.upload</code>): to send finished videos to the creator's TikTok inbox as drafts.</li>
+    <li><b>Video list</b> (<code>video.list</code>): to read the stats of the creator's own posted videos.</li>
+  </ul>
+
+  <h2>About the channel</h2>
+  <p>Historically Awkward tells the strangest and funniest true stories from history with animated maps and an old explorer as the narrator. Every fact is checked with at least two sources.</p>
+
+  <p class="small">Read our <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>. Questions: <a href="mailto:historicallyawkward.hq@gmail.com">historicallyawkward.hq@gmail.com</a></p>
+</main>
+<footer>
+  © 2026 Historically Awkward Studio ·
+  <a href="terms.html">Terms of Service</a> ·
+  <a href="privacy.html">Privacy Policy</a>
+  <br><span class="small">Not affiliated with or endorsed by TikTok.</span>
+</footer>
+</body>
+</html>
